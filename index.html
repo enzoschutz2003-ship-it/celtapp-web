@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>CeltApp Web Animée</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>CeltApp Web Animée</h1>
+
+    <div id="hub">
+        <input type="text" id="pseudoInput" placeholder="Entrez votre pseudo">
+        <button id="createBtn">Créer une partie</button>
+        <button id="joinBtn">Rejoindre une partie</button>
+        <div id="info"></div>
+    </div>
+
+    <div id="game" class="hidden">
+        <canvas id="gameCanvas" width="800" height="400"></canvas>
+
+        <div id="controls">
+            <button id="spinLetter">Roulette Lettre 🎲</button>
+            <div id="letterDiv">Lettre : ?</div>
+        </div>
+
+        <div id="petitBacForm">
+            <div class="category">
+                <label>Prénom</label><input id="catPrenom">
+                <label>Pays</label><input id="catPays">
+                <label>Animal</label><input id="catAnimal">
+                <label>Fruit/Légume</label><input id="catFruit">
+                <label>Objet</label><input id="catObjet">
+            </div>
+            <button id="endPetitBac">Valider</button>
+        </div>
+
+        <div id="pbResults"></div>
+        <div id="quiz" class="hidden">
+            <h2>Quiz</h2>
+            <div id="quizQuestion">Question</div>
+            <input id="quizAnswer" placeholder="Votre réponse">
+            <button id="submitQuiz">Soumettre</button>
+            <div id="quizResults"></div>
+        </div>
+    </div>
+</div>
+
+<script src="sprite.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
